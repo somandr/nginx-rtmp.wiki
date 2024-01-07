@@ -1,4 +1,6 @@
-# Creating an RTMP Server on Mac OS for Social Media Streaming Using Nginx and Stunnel.
+# Creating an RTMP Server on Mac OS for Social Media Multistreaming Using Nginx and Stunnel.
+
+### This is a complete guide on how to Live Stream to several platforms simultaneously (Simulcast) directly from your Mac, free and without third-party software.
 
 _Real-Time Messaging Protocol (RTMP) is a protocol for streaming audio, video, and data over the internet. It's widely used in broadcasting and can be utilized for streaming on social media platforms (Youtube, Facebook, Instagram, Twich etc). In this guide, we will walk you through the process of setting up an RTMP server on Mac OS using [Nginx](https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-open-source/), a popular open-source web server, and [Stunnel](https://www.stunnel.org/), a utility that provides universal TLS/SSL and tunneling RTMPS, which is RTMP over a TLS/SSL connection for Facebook and Instagram video live streaming._
 
