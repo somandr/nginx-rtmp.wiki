@@ -8,3 +8,6 @@ Before we begin, ensure that you have the following:
 * A Mac computer with the latest version of Mac OS installed.
 * Administrator access to install and configure software.
 * A stable internet connection.
+
+## Step 1: Installing Homebrew
+Homebrew is a package manager for Mac OS that simplifies the installation of software. If you haven't installed Homebrew yet, you can do so by running the following command in your terminal:
