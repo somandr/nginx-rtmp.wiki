@@ -10,4 +10,5 @@ Before we begin, ensure that you have the following:
 * A stable internet connection.
 
 ## Step 1: Installing Homebrew
-Homebrew is a package manager for Mac OS that simplifies the installation of software. If you haven't installed Homebrew yet, you can do so by running the following command in your terminal:
+[Homebrew](https://brew.sh/) is a package manager for Mac OS that simplifies the installation of software. If you haven't installed Homebrew yet, you can do so by running the following command in your terminal:
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
