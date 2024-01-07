@@ -1,1 +1,1 @@
-Welcome to the nginx-rtmp wiki!
+Nginx-rtmp wiki!
